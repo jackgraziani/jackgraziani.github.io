@@ -41,6 +41,13 @@ ul { margin: 6px 0 14px; padding-left: 22px; }
 
 .meta { margin-bottom: 8px; color: var(--muted); font-size: 15px; }
 
+/* About page photo: right of the text, above it on phones */
+.portrait { float: right; margin: 4px 0 20px 32px; border: 1px solid var(--line); }
+@media (max-width: 600px) {
+  .portrait { float: none; display: block; width: 160px; height: 160px; margin: 0 0 16px; }
+}
+main::after { content: ""; display: block; clear: both; }
+
 /* Keep embedded sheets and PDFs white against the grey page */
 iframe { background: #fff; }
 
