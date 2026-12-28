@@ -40,6 +40,9 @@ ul { margin: 6px 0 14px; padding-left: 22px; }
 
 .meta { margin-bottom: 8px; color: var(--muted); font-size: 15px; }
 
+/* Thin line between projects */
+article + article { margin-top: 40px; border-top: 1px solid var(--line); }
+
 footer {
   margin-top: 56px;
   padding-top: 12px;
