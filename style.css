@@ -1,5 +1,6 @@
 /* Shared by every page. Change colors and fonts here once. */
 :root {
+  --page: #f7f7f7;
   --text: #222;
   --muted: #666;
   --line: #ddd;
@@ -14,7 +15,7 @@ body {
   padding: 48px 20px;
   font: 17px/1.6 Georgia, serif;
   color: var(--text);
-  background: #fff;
+  background: var(--page);
 }
 
 a { color: var(--link); }
@@ -39,6 +40,9 @@ p { margin: 0 0 14px; }
 ul { margin: 6px 0 14px; padding-left: 22px; }
 
 .meta { margin-bottom: 8px; color: var(--muted); font-size: 15px; }
+
+/* Keep embedded sheets and PDFs white against the grey page */
+iframe { background: #fff; }
 
 /* Thin line between projects */
 article + article { margin-top: 40px; border-top: 1px solid var(--line); }
